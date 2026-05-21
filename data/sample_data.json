@@ -1,0 +1,15 @@
+[
+  {
+    "weton": "Senin Wage",
+    "language": "Javanese",
+    "style": "Casual",
+    "instruction": "Respond casually to a relationship vent",
+    "input": "Aku kesel, dheweke mung diwaca chatku tapi ora dibales nganti bengi.",
+    "response": "Wong Senin Wage kadang meneng dudu mergo ora peduli, nanging lagi kesel pikirane.",
+    "relevance": 8,
+    "depth": 7,
+    "naturalness": 9,
+    "total": 24,
+    "type": "positive"
+  }
+]
